@@ -156,7 +156,7 @@ Python • YOLOv8 • OpenCV • Streamlit • Scikit-Learn
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=Atharv105&theme=tokyonight"/>
 
 </p>
 
@@ -166,7 +166,7 @@ Python • YOLOv8 • OpenCV • Streamlit • Scikit-Learn
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atharv105&theme=tokyo-night"/>
 
 </p>
 
