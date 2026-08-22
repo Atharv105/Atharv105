@@ -184,6 +184,8 @@ Python • YOLOv8 • OpenCV • Streamlit • Scikit-Learn
 
 💻 GitHub : https://github.com/Atharv105
 
+🧩 LeetCode : https://leetcode.com/u/atharvdhandale/
+
 </p>
 
 ---
